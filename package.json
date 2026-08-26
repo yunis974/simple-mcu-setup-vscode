@@ -14,10 +14,31 @@
   "contributes": {
     "commands": [
       {
-        "command": "mcu-setup.helloWorld",
-        "title": "Hello World"
+        "command": "mcu-setup.createProject",
+        "title": "MCU Setup: Create Project"
+
       }
-    ]
+    ],
+    "viewsContainers": {
+        "activitybar": [
+          {
+              "id": "mcu-setup",
+              "title": "MCU Setup",
+              "icon": "ressources/mcu.svg"
+          }
+      ]
+    },
+    "views": {
+      "mcu-setup": [
+        {
+          "id": "mcuSetupView",
+          "name": "MCU Setup",
+          "icon": "ressources/mcu.svg",
+          "type": "webview"
+        }
+      ]
+    }
+
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
